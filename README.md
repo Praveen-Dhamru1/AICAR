@@ -1,4 +1,4 @@
-# Model API
+# AICAR
 
 ## Run locally
 
