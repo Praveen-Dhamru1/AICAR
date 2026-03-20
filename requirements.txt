@@ -3,3 +3,5 @@ uvicorn
 tensorflow-cpu
 numpy
 pydantic
+Pillow
+python-multipart
